@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Newport Consultants | SFR Turns, Renovations & Maintenance | Atlanta Metro</title>
-<meta name="description" content="Newport Consultants provides unit turns, make-ready inspections, capital improvements, and maintenance for property managers and REITs across the Atlanta metro. 25 years in business, trusted by national REIT portfolios across the metro.">
+<meta name="description" content="Newport Consultants provides SFR unit turns, make-ready inspections, capital improvements, and maintenance for property managers and REITs across metro Atlanta. 4,000+ turns completed since 2017, 25 years in business.">
 <link rel="canonical" href="https://newport-consultants.com/">
 <meta property="og:title" content="Newport Consultants | SFR Turns, Renovations & Maintenance">
 <meta property="og:description" content="Unit turns, make-ready inspections, capital improvements, and maintenance for property managers and REITs across the Atlanta metro.">
@@ -210,7 +210,8 @@
   .cred-item p{font-size:0.88rem;color:var(--steel);margin-top:2px;}
 
   /* ===== SERVICES ===== */
-  .services{background:var(--cream);}
+  .portfolio{background:var(--cream);}
+  .services{background:var(--paper);}
   .service-list{border-top:1px solid var(--line);}
   .service-row{
     display:grid;
@@ -247,8 +248,8 @@
   .area-chip.hub{border-color:var(--orange);color:var(--orange);font-weight:600;}
 
   /* ===== PROCESS ===== */
-  .process{background:var(--paper);}
-  .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);}
+  .process{background:var(--cream);}
+  .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);}
   .process-step{padding:28px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
   .process-step .pnum{font-family:'IBM Plex Mono',monospace;color:var(--orange);font-size:0.85rem;margin-bottom:12px;}
   .process-step h3{font-size:1.25rem;margin-bottom:8px;}
@@ -288,6 +289,24 @@
   .footer-col h4{font-family:'IBM Plex Mono',monospace;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;color:#7C89A0;margin-bottom:12px;}
   .footer-bottom{padding-top:24px;font-size:0.82rem;color:#7C89A0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
 
+  /* ===== PROCESS TIMELINE ===== */
+  .timeline{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:8px;}
+  .timeline li{position:relative;padding:40px 16px 0 0;}
+  .timeline li::before{content:"";position:absolute;top:11px;left:0;right:0;height:4px;background:var(--line);}
+  .timeline li::after{
+    content:attr(data-step);position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;
+    background:var(--navy-deep);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:0.78rem;font-weight:600;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .timeline li:last-child::before{background:var(--orange);}
+  .timeline li:last-child::after{background:var(--orange);color:#fff;}
+  .timeline h3{font-size:1.25rem;margin-bottom:8px;}
+  .timeline p{font-size:0.9rem;color:var(--steel);}
+  .contact-actions{margin-bottom:20px;}
+  .area-sub{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:#7C89A0;margin:36px 0 14px;}
+  .area-note{color:#AAB4C6;font-size:0.95rem;margin-top:24px;max-width:560px;}
+  .vendor-intro{color:#3B4150;font-size:1.02rem;max-width:460px;}
+
   /* ===== RESPONSIVE ===== */
   @media (max-width:900px){
     .about-grid, .contact-grid{grid-template-columns:1fr;gap:48px;}
@@ -295,6 +314,9 @@
     .stat:nth-child(2){border-right:none;}
     .stat{border-bottom:1px solid var(--line);}
     .process-grid{grid-template-columns:repeat(2,1fr);}
+    .timeline{grid-template-columns:1fr;}
+    .timeline li{padding:0 0 26px 46px;}
+    .timeline li::before{top:0;bottom:0;left:11px;right:auto;width:4px;height:auto;}
     .service-row{grid-template-columns:50px 1fr;}
     .service-row p{grid-column:2/3;}
   }
@@ -319,10 +341,10 @@
     <a href="#top" class="brand"><span class="mark"></span>Newport Consultants</a>
     <div class="navlinks">
       <a href="#services">Services</a>
-      <a href="#area">Service Area</a>
       <a href="#process">Process</a>
+      <a href="#area">Service Area</a>
       <a href="#contact">Contact</a>
-      <a href="tel:6787773531" class="navphone">678-777-3531</a>
+      <a href="tel:+14709177535" class="navphone">470-917-7535</a>
     </div>
   </nav>
 </header>
@@ -331,11 +353,11 @@
 <section class="hero" style="padding-top:88px;">
   <div class="hero-inner">
     <span class="eyebrow">Atlanta Metro &middot; SFR Turns &amp; Renovations</span>
-    <h1>Problem house?<br>We turn it <span>around.</span></h1>
-    <p class="lead">Newport Consultants handles unit turns, make-ready inspections, and renovations for property managers and REITs across the Atlanta metro — on schedule, on budget, every time.</p>
+    <h1>Turn capacity that grows with <span>your portfolio.</span></h1>
+    <p class="lead">Newport Consultants has performed turns for single-family rental owners since 2017, with over 4,000 completed under leadership that brings three years of corporate, institutional-level experience. Send five homes or fifty: each one gets the same scope, schedule and standard.</p>
     <div class="hero-ctas">
-      <a href="tel:6787773531" class="btn btn-primary">Call 678-777-3531</a>
-      <a href="#contact" class="btn btn-ghost">Request a Quote</a>
+      <a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns" class="btn btn-primary">Email the Turns Department</a>
+      <a href="tel:+14709177535" class="btn btn-ghost">Call 470-917-7535</a>
     </div>
   </div>
   <div class="wrap">
@@ -345,12 +367,12 @@
         <div class="label">In business since 2001</div>
       </div>
       <div class="stat">
-        <div class="num">12&ndash;25<span class="unit">/MO</span></div>
+        <div class="num">35<span class="unit">+/MO</span></div>
         <div class="label">Turns completed monthly</div>
       </div>
       <div class="stat">
-        <div class="num">400<span class="unit">+</span></div>
-        <div class="label">Turns in the last 2 years</div>
+        <div class="num">4,000<span class="unit">+</span></div>
+        <div class="label">Turns completed since 2017</div>
       </div>
       <div class="stat">
         <div class="num" style="font-size:1.3rem;">REIT-Trusted</div>
@@ -368,7 +390,7 @@
         <span class="section-tag">Who We Are</span>
         <h2 style="font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:22px;">25 years of keeping single-family rentals rent-ready</h2>
         <p>Newport Consultants has served the Atlanta metro since 2001. We work directly with property managers and REITs to turn, renovate, and maintain single-family rental homes — the kind of work that keeps a portfolio occupied and a maintenance queue under control.</p>
-        <p>We currently do <strong>ongoing work for national REITs</strong> and complete <strong>12 to 25 turns a month</strong> across the metro, working within the SLA timelines our REIT and property management partners require, with lead-safe compliance overseen by our certified management team.</p>
+        <p>We currently do <strong>ongoing work for national REITs</strong> and complete <strong>35+ turns a month</strong> across the metro, with <strong>4,000+ turns completed since 2017</strong>. We work within the SLA timelines our REIT and property management partners require, with lead-safe compliance overseen by our certified management team.</p>
       </div>
       <div class="cred-list">
         <div class="cred-item">
@@ -377,7 +399,7 @@
         </div>
         <div class="cred-item">
           <span class="tick"></span>
-          <div><span class="t">Built for institutional portfolios</span><p>Systems and reporting suited to REIT and property management workflows, not one-off jobs.</p></div>
+          <div><span class="t">Institutional-level leadership</span><p>Our leadership brings three years of corporate, institutional-level experience to every portfolio.</p></div>
         </div>
         <div class="cred-item">
           <span class="tick"></span>
@@ -396,6 +418,33 @@
   </div>
 </section>
 
+<section class="portfolio" id="portfolios">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">Built For Scale</span>
+      <h2>Built for mid-size and large portfolios</h2>
+      <p>We have worked at institutional volume for years, so taking on your homes does not mean learning on your time. Start with a handful of addresses and add more as fast as you like. References are available on request.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="pnum">Capacity</div>
+        <h3>Volume without drop-off</h3>
+        <p>The fiftieth home in a month is scoped, scheduled and checked the same way as the first.</p>
+      </div>
+      <div class="process-step">
+        <div class="pnum">Coverage</div>
+        <h3>Scattered homes or whole communities</h3>
+        <p>Scattered-site portfolios and build-to-rent communities, across several counties at once.</p>
+      </div>
+      <div class="process-step">
+        <div class="pnum">Planning</div>
+        <h3>Crews added ahead of need</h3>
+        <p>Share your move-out forecast and we line up crews before the homes come vacant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="services" id="services">
   <div class="wrap">
     <div class="section-head">
@@ -407,7 +456,7 @@
       <div class="service-row">
         <div class="idx">01</div>
         <h3>Unit Turns</h3>
-        <p>Full turnaround between tenants — repairs, cleaning, paint, and punch-list items completed fast so the unit stays off the vacancy report.</p>
+        <p>The full job between residents: repairs, paint, flooring, fixtures, trash-out and a final clean, finished to your rent-ready standard.</p>
       </div>
       <div class="service-row">
         <div class="idx">02</div>
@@ -437,7 +486,64 @@
       <div class="service-row">
         <div class="idx">07</div>
         <h3>Occupied Maintenance</h3>
-        <p>Repairs and upkeep completed with a tenant in place, scheduled and handled with minimal disruption.</p>
+        <p>Repairs and work orders on occupied homes, handled with minimal disruption, with before-and-after photos so you can close them out without a site visit.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">08</div>
+        <h3>Winterizations</h3>
+        <p>Vacant homes winterized and de-winterized on your schedule, so a cold snap does not turn into a burst-pipe claim.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">How It Works</span>
+      <h2>How a turn runs with us</h2>
+      <p>Every vacant day costs you rent. We run each home through the same six steps, walk it within 24 to 48 hours and meet your SLAs, so your team always knows where it stands.</p>
+    </div>
+    <ol class="timeline">
+      <li data-step="1"><h3>Reach out</h3><p>Call or email us with the address and your move-out notice.</p></li>
+      <li data-step="2"><h3>Walk</h3><p>We walk the home within 24 to 48 hours of your notice.</p></li>
+      <li data-step="3"><h3>Scope</h3><p>You get a line-item scope with photos and pricing to approve.</p></li>
+      <li data-step="4"><h3>Work</h3><p>Repairs, paint, flooring and cleaning, scheduled back to back.</p></li>
+      <li data-step="5"><h3>Check</h3><p>We walk it again against your rent-ready standard before we call it done.</p></li>
+      <li data-step="6"><h3>Rent-ready</h3><p>Completion photos and one invoice, sent the way your AP team wants them.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="vendor">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-copy">
+        <span class="section-tag">Vendor Onboarding</span>
+        <h2 style="font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:22px;">Ready for your vendor file</h2>
+        <p class="vendor-intro">We know onboarding has a checklist. Ours is ready to send the day you ask.</p>
+      </div>
+      <div class="cred-list">
+        <div class="cred-item">
+          <span class="tick"></span>
+          <div><span class="t">W-9 for Newport Consultants LLC</span><p>A Georgia company.</p></div>
+        </div>
+        <div class="cred-item">
+          <span class="tick"></span>
+          <div><span class="t">General Liability and Workers Compensation coverage carried</span><p>Certificate of insurance on request.</p></div>
+        </div>
+        <div class="cred-item">
+          <span class="tick"></span>
+          <div><span class="t">Additional insured on request</span><p>Your company named as additional insured.</p></div>
+        </div>
+        <div class="cred-item">
+          <span class="tick"></span>
+          <div><span class="t">Signed vendor or contractor agreement</span></div>
+        </div>
+        <div class="cred-item">
+          <span class="tick"></span>
+          <div><span class="t">Work accepted and closed out through your work-order system</span></div>
+        </div>
       </div>
     </div>
   </div>
@@ -447,48 +553,23 @@
   <div class="wrap">
     <div class="section-head">
       <span class="section-tag">Where We Work</span>
-      <h2>Serving the Atlanta metro</h2>
-      <p>Based in the metro, with crews regularly out across these areas.</p>
+      <h2>All metro Atlanta counties</h2>
+      <p>We cover the 11-county metro Atlanta core. Scattered-site homes and build-to-rent communities are both welcome.</p>
     </div>
     <div class="area-grid">
-      <span class="area-chip hub">Atlanta Metro (Hub)</span>
-      <span class="area-chip">Locust Grove</span>
-      <span class="area-chip">Dallas / Temple</span>
-      <span class="area-chip">Covington</span>
-      <span class="area-chip">Cartersville</span>
-      <span class="area-chip">Hoschton</span>
+      <span class="area-chip">Cherokee</span>
+      <span class="area-chip">Clayton</span>
+      <span class="area-chip">Cobb</span>
+      <span class="area-chip">DeKalb</span>
+      <span class="area-chip">Douglas</span>
+      <span class="area-chip">Fayette</span>
+      <span class="area-chip">Forsyth</span>
+      <span class="area-chip">Fulton</span>
+      <span class="area-chip">Gwinnett</span>
+      <span class="area-chip">Henry</span>
+      <span class="area-chip">Rockdale</span>
     </div>
-  </div>
-</section>
-
-<section class="process" id="process">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-tag">How It Works</span>
-      <h2>From call to completed turn</h2>
-    </div>
-    <div class="process-grid">
-      <div class="process-step">
-        <div class="pnum">Step 01</div>
-        <h3>Call or request a quote</h3>
-        <p>Tell us the address and what's going on. We'll ask a few questions to scope the job.</p>
-      </div>
-      <div class="process-step">
-        <div class="pnum">Step 02</div>
-        <h3>Walkthrough &amp; scope</h3>
-        <p>We inspect the property and send back a clear scope of work and cost — no surprises later.</p>
-      </div>
-      <div class="process-step">
-        <div class="pnum">Step 03</div>
-        <h3>Work scheduled</h3>
-        <p>We schedule the crew and keep you updated as the job moves — occupied or vacant.</p>
-      </div>
-      <div class="process-step">
-        <div class="pnum">Step 04</div>
-        <h3>Sign-off</h3>
-        <p>Final walkthrough, punch list closed out, and the property's ready to show or re-occupy.</p>
-      </div>
-    </div>
+    <p class="area-note">If your homes reach beyond the metro area, ask us.</p>
   </div>
 </section>
 
@@ -497,14 +578,16 @@
     <div class="contact-grid">
       <div class="contact-left">
         <span class="section-tag">Get In Touch</span>
-        <h2>Have a problem house? Let's fix it.</h2>
-        <p>Call for the fastest response, or send over the property details and we'll get back to you with a scope and quote.</p>
+        <h2>Try us on a few homes</h2>
+        <p>Send two or three vacant addresses. We will walk them, scope them and show you how we work before you commit to anything more.</p>
         <div class="call-card">
           <div class="label">Call Now</div>
-          <a href="tel:6787773531" class="phone">678-777-3531</a>
+          <a href="tel:+14709177535" class="phone">470-917-7535</a>
         </div>
-        <p class="contact-note">Or email <a href="mailto:service@newport-consultants.com" style="color:var(--navy-deep);font-weight:600;">service@newport-consultants.com</a> directly.</p>
-        <p class="contact-note" style="margin-top:8px;">Serving property managers and REITs across the Atlanta metro. Built for institutional single-family rental portfolios.</p>
+        <div class="contact-actions">
+          <a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns" class="btn btn-primary">turns@newport-consultants.com</a>
+        </div>
+        <p class="contact-note">Serving property managers and REITs across the Atlanta metro. Built for institutional single-family rental portfolios.</p>
       </div>
       <form action="https://formspree.io/f/xbdnzdgw" method="POST">
         <input type="hidden" name="_subject" value="New quote request — Newport Consultants website">
@@ -542,6 +625,7 @@
             <option>Preventative Maintenance</option>
             <option>Emergency Maintenance</option>
             <option>Occupied Maintenance</option>
+            <option>Winterization</option>
             <option>Not sure yet</option>
           </select>
         </div>
@@ -564,13 +648,12 @@
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
-        <p><a href="tel:6787773531">678-777-3531</a></p>
-        <p><a href="mailto:service@newport-consultants.com">service@newport-consultants.com</a></p>
-        <p>Atlanta Metro, GA</p>
+        <p><a href="tel:+14709177535">470-917-7535</a></p>
+        <p><a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns">turns@newport-consultants.com</a></p>
       </div>
       <div class="footer-col">
         <h4>Service Area</h4>
-        <p>Locust Grove &middot; Dallas/Temple<br>Covington &middot; Cartersville &middot; Hoschton</p>
+        <p>11-county metro Atlanta core<br>Scattered-site &amp; build-to-rent</p>
       </div>
       <div class="footer-col">
         <h4>Partnerships</h4>
