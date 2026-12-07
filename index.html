@@ -303,6 +303,14 @@
   .timeline h3{font-size:1.25rem;margin-bottom:8px;}
   .timeline p{font-size:0.9rem;color:var(--steel);}
   .contact-actions{margin-bottom:20px;}
+  .hero-ctas{align-items:flex-start;}
+  .cta-group{display:flex;flex-direction:column;align-items:flex-start;gap:10px;}
+  .mail-alts{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;letter-spacing:0.04em;color:#C9D2E0;display:flex;flex-wrap:wrap;gap:6px;}
+  .mail-alt{color:#C9D2E0;text-decoration:underline;text-underline-offset:3px;}
+  .mail-alt:hover{color:#fff;}
+  .mail-alt:focus-visible{outline:3px solid var(--orange);outline-offset:3px;}
+  .contact-actions .mail-alts, .contact-actions .mail-alt{color:var(--steel);}
+  .contact-actions .mail-alt:hover{color:var(--navy-deep);}
   .area-sub{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:#7C89A0;margin:36px 0 14px;}
   .area-note{color:#AAB4C6;font-size:0.95rem;margin-top:24px;max-width:560px;}
   .vendor-intro{color:#3B4150;font-size:1.02rem;max-width:460px;}
@@ -356,7 +364,10 @@
     <h1>Turn capacity that grows with <span>your portfolio.</span></h1>
     <p class="lead">Newport Consultants has performed turns for single-family rental owners since 2017, with over 4,000 completed under leadership that brings three years of corporate, institutional-level experience. Send five homes or fifty: each one gets the same scope, schedule and standard.</p>
     <div class="hero-ctas">
-      <a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns" class="btn btn-primary">Email the Turns Department</a>
+      <div class="cta-group">
+        <a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns" class="btn btn-primary">Email the Turns Department</a>
+        <div class="mail-alts"><span>or open in</span> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=turns@newport-consultants.com&amp;su=Vendor%20inquiry%20-%20SFR%20turns" class="mail-alt" target="_blank" rel="noopener">Gmail &#8599;</a> <span>&middot;</span> <a href="https://outlook.office.com/mail/deeplink/compose?to=turns@newport-consultants.com&amp;subject=Vendor%20inquiry%20-%20SFR%20turns" class="mail-alt" target="_blank" rel="noopener">Outlook &#8599;</a></div>
+      </div>
       <a href="tel:+14709177535" class="btn btn-ghost">Call 470-917-7535</a>
     </div>
   </div>
@@ -585,7 +596,10 @@
           <a href="tel:+14709177535" class="phone">470-917-7535</a>
         </div>
         <div class="contact-actions">
-          <a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns" class="btn btn-primary">turns@newport-consultants.com</a>
+          <div class="cta-group">
+            <a href="mailto:turns@newport-consultants.com?subject=Vendor%20inquiry%20-%20SFR%20turns" class="btn btn-primary">turns@newport-consultants.com</a>
+            <div class="mail-alts"><span>or open in</span> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=turns@newport-consultants.com&amp;su=Vendor%20inquiry%20-%20SFR%20turns" class="mail-alt" target="_blank" rel="noopener">Gmail &#8599;</a> <span>&middot;</span> <a href="https://outlook.office.com/mail/deeplink/compose?to=turns@newport-consultants.com&amp;subject=Vendor%20inquiry%20-%20SFR%20turns" class="mail-alt" target="_blank" rel="noopener">Outlook &#8599;</a></div>
+          </div>
         </div>
         <p class="contact-note">Serving property managers and REITs across the Atlanta metro. Built for institutional single-family rental portfolios.</p>
       </div>
